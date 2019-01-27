@@ -1,0 +1,3 @@
+If we set the IP address on the bot to a static IP, I was unable to access certain pages. The netmask appears to be set properly for the bot to access the internet, nonetheless, github.com couldn't be reached. So for cloning into a git repo we always temporarily disable the static IP and allow the Raspberry Pi to set an IP for itself.
+
+**Remember to always turn the IP address to static IP before we run any ROS code as we have set the ROS_IP environment variable as the static IP of the bot.** The bot will be unable to communicate over ROS if the IP doesnt match.
