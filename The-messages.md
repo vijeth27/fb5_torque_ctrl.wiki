@@ -23,6 +23,7 @@ _interval_ gives the time between two subsequent readings of the encoder positio
 Since the BIO Code receives single bytes serially and each of encoderR and encoderL can store upto two bytes of  data, four bytes of data come over the serial. The sum of these four bytes and it's modulus with 256 gives us the chksum. 
 
 `sum=ord(encoderRightHighBit)+ord(encoderRightLowBit)+ord(encoderLeftHighBit)+ord(encoderLeftLowBit)`
+
 `encoder.chksum=ord(chksum)==sum%256`
 
 If encoder.chksum is 1 we accept the encoder data.
