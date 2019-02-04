@@ -1,0 +1,1 @@
+The script creates one ROS publisher and one ROS subscriber node. It communicates over two topics /encoderData and /pwmInput, publishing over the former and subscribing to the latter. Messages pertaining to each topic encoderData.msg and PwmInput.msg can be found in the msg folder of this package. Their descriptions can be found on this page. 
