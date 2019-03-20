@@ -7,3 +7,7 @@ Also the ROS_IP of the master has to be set as well. Essentially ROS_IP variable
 The BIO code now supplys a minimum voltage even if the PWM is lower so that the bot moves along slowly. Idea is to prevent the sudden boosts that were occuring occasionally when the bot stops when the PWM is below a threshold. This has to be calibrated
 
 If we git pull the code into any bot, one change has to made each time. Make sure the variable botNum in torqueVoronoi.py is set correctly. 
+
+**Issue of encoder data for feedback**
+
+The encoder data was very messy and thus the usage of encoder data for feedback proved to be challenging. We will now use the VICON data for everything including for computing the angular velocity feedback to the motors.The transformation matrix will then be used to compute bot linear and angular velocity as well as individual wheel velocity.
